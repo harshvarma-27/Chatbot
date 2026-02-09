@@ -1,0 +1,358 @@
+##AIML
+
+#faculty_knowledge.txt
+Dr. Y. Ramadevi (Head) is a Professor & HOD in the AIML department. They teach Machine Learning, Deep Learning, Computer Science. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Dr.Y.Ramadevi_CSE_Aug2023.pdf
+Dr. Prabhakar Kandukuri is a Professor in the AIML department. They teach Software Engineering, Deep Learning. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Dr.-Prabhakar-AIML-Faculty-Profile.pdf
+Dr. Damodar Reddy Edla (Adjunct) is a Professor (Adjunct) in the AIML department.
+Dr. Y. C. A. Padmanabha Reddy is a Associate Professor in the AIML department. They teach Machine Learning, Deep Learning, Algorithms. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Dr.YCAPREDDY_AIML_CBIT-Profile.pdf
+Dr. Garlapati Narayana is a Associate Professor in the AIML department. They teach Computer Networks, Network Security, Operating Systems. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Dr.G.Narayana-AIML-Faculty-Profile.pdf
+Smt. K. Mary Sudha Rani is a Assistant Professor in the AIML department. They teach Machine Learning, Image Processing. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/K.Mary-Sudha-Rani_CSE-1.pdf
+Sri B. Sateesh is a Assistant Professor in the AIML department. They teach Machine Learning. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/B.Sateesh_CSE-AIML.pdf
+Smt. G. Kavita is a Assistant Professor in the AIML department. They teach Data Mining, IoT, CAMP. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Kavita-CSE-AIML.pdf
+Smt. D. Naga Jyothi is a Assistant Professor in the AIML department. They teach Data Analytics, Machine Learning. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/D.NagaJyothi-CSE-AIML.pdf
+Mr. Panigrahi Srikanth is a Assistant Professor in the AIML department. They teach Machine Learning, Deep Learning, Natural Language Processing. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Panigrahi-Srikanth-Profile-AIML-2024.pdf
+Ms. Ramya Thavva is a Assistant Professor in the AIML department. They teach C, Java, Python, Data Structures. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/T-Ramya_CSE-AIML.pdf
+Ms. Dusa Prachi Pramod is a Assistant Professor in the AIML department. They teach Cloud Computing, Image Processing. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Ms.-PRACHI-DUSA-AIML.pdf
+Ms. Falak Naaz is a Assistant Professor in the AIML department. They teach Design Analysis and Algorithms, DBMS. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Falaknaaz_AIML_CBIT-Profile.pdf
+Mr. Panduraju Pagidimalla is a Assistant Professor in the AIML department. They teach Data Algorithms. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Profile_P_Panduraju-AIML-03.02.2025.pdf
+Mr. N.V. Krishna Rao is a Assistant Professor in the AIML department. They teach Compiler Design, OOP, Programming Languages. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Profile_N_V_Krishna_Rao_AIML.pdf
+Mr. Rathod Sai Vamshi Krishna is a Assistant Professor in the AIML department. They teach DBMS, Machine Learning, Python. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/AIML_Rathod-Sai-Vamshi-Krishna-Faculty-Profile.pdf
+Ms. Golla Baby Lakshmi Prasanna is a Assistant Professor in the AIML department. They teach Debugging. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/babylakshmiprasanna_AIML_CBIT-Profile-1.pdf
+
+#Subjects_knowledge.txt
+Linear Algebra & Calculus (code: 22MTC01) is taught in Semester 1.
+Optics and Semiconductor Physics (code: 22PYC01) is taught in Semester 1.
+Problem Solving and Programming (code: 22CSC01) is taught in Semester 1.
+English (code: 22EGC01) is taught in Semester 1.
+Optics and Semiconductor Physics Lab (code: 22PYC03) is taught in Semester 1.
+English Lab (code: 22EGC02) is taught in Semester 1.
+Problem Solving and Programming Lab (code: 22CSC02) is taught in Semester 1.
+CAD and Drafting (code: 22MEC01) is taught in Semester 1.
+Digital Fabrication Lab (code: 22MEC38) is taught in Semester 1.
+Differential Equations & Numerical Methods (code: 22MTC04) is taught in Semester 2.
+Chemistry (code: 22CYC01) is taught in Semester 2.
+Basic Electrical Engineering (code: 22EEC01) is taught in Semester 2.
+Object Oriented Programming (code: 22CSC03) is taught in Semester 2.
+Chemistry Lab (code: 22CYC02) is taught in Semester 2.
+Community Engagement (code: 22MBC02) is taught in Semester 2.
+Object-Oriented Programming Lab (code: 22CSC04) is taught in Semester 2.
+Robotics & Drones Lab (code: 22MEC37) is taught in Semester 2.
+Basic Electrical Engineering Lab (code: 22EEC02) is taught in Semester 2.
+Data Structures (code: 22CSC05) is taught in Semester 3.
+Database Management Systems (code: 22CSC11) is taught in Semester 3.
+Discrete Mathematics (code: 22CSC32) is taught in Semester 3.
+Engineering Economics and Accountancy (code: 22MBC01) is taught in Semester 3.
+Data Structures Lab (code: 22CSC06) is taught in Semester 3.
+Database Management Systems Lab (code: 22CSC12) is taught in Semester 3.
+Discrete Mathematics Lab (code: 22CSC33) is taught in Semester 3.
+Statistical Programming in R (code: 22MBC03) is taught in Semester 3.
+Statistical Programming in R Lab (code: 22MBC04) is taught in Semester 3.
+Computer Architecture and Microprocessor (code: 22AMC01) is taught in Semester 4.
+Principles of Artificial Intelligence (code: 22AMC02) is taught in Semester 4.
+Introduction to Machine Learning (code: 22AMC03) is taught in Semester 4.
+Agile Software Development (code: 22AMC08) is taught in Semester 4.
+Operating Systems (code: 22CSC15) is taught in Semester 4.
+Math Foundation for Data Science and Security (code: 22MTC13) is taught in Semester 4.
+PAI Lab (code: 22AMC04) is taught in Semester 4.
+ML Lab (code: 22AMC05) is taught in Semester 4.
+OS Lab (code: 22AMC09) is taught in Semester 4.
+Math Foundation Lab (code: 22MTC14) is taught in Semester 4.
+Image Processing (code: 22CAC01) is taught in Semester 5.
+Optimization Techniques for ML (code: 22AMC10) is taught in Semester 5.
+Deep Learning (code: 22CAC04) is taught in Semester 5.
+Design and Analysis of Algorithms (code: 22CSC14N) is taught in Semester 5.
+Professional Elective – I (code: 22E) is taught in Semester 5.
+Open Elective – I (code: 22O) is taught in Semester 5.
+Image Processing Lab (code: 22CAC02) is taught in Semester 5.
+Optimization Techniques Lab (code: 22AMC11) is taught in Semester 5.
+Deep Learning Lab (code: 22CAC05) is taught in Semester 5.
+Mini Project (code: 22AMC12) is taught in Semester 5.
+Upskill Certification – I (code: 22AMU01) is taught in Semester 5.
+Data Communication & Computer Networks (code: 22CAC06) is taught in Semester 6.
+Automata and Compiler Design (code: 22CAC07) is taught in Semester 6.
+Professional Elective – II (code: 22E) is taught in Semester 6.
+Professional Elective – III (code: 22E) is taught in Semester 6.
+Quantum Computing for ML (code: 22MTC18) is taught in Semester 6.
+Universal Human Values II (code: 22EEM01) is taught in Semester 6.
+Employability Skills (code: 22EGC03) is taught in Semester 6.
+Mini Project (code: 22AMC12) is taught in Semester 6.
+Professional Elective Lab (code: 22E) is taught in Semester 6.
+Natural Language Processing (code: 22CAC08) is taught in Semester 7.
+Professional Elective – IV (code: 22E) is taught in Semester 7.
+Open Elective – II (code: 22O) is taught in Semester 7.
+Indian Constitution (code: 22EGM01) is taught in Semester 7.
+NLP Lab (code: 22CAC09) is taught in Semester 7.
+Professional Elective – IV Lab (code: 22E) is taught in Semester 7.
+Technical Seminar (code: 22AMC13) is taught in Semester 7.
+Professional Elective – V (code: 22E) is taught in Semester 8.
+Open Elective – III (code: 22O) is taught in Semester 8.
+Environmental Science (code: 22CEM01) is taught in Semester 8.
+Project – Part II (code: 22AMC15) is taught in Semester 8.
+
+
+#Others_knowledge.txt
+Under Events: "CBIT Annual Tech Fest" — Annual tech fest with coding & robotics. Link: https://www.cbit.ac.in/academic_post/aiml-events/  
+Under Placements: "Placement Portal" — Portal to view job openings and register. Link: https://www.cbit.ac.in//placement_post/placement/  
+Under Curriculum: "AIML Curriculum PDF" — Full AIML course syllabus. Link: https://cbit.ac.in/current_students/ug-and-pg-syllabus-structure  
+Under Calendar: "Academic Calendar 2025" — Semester-wise dates and holidays. Link: https://cbit.ac.in/current_students/ug-and-pg-syllabus-structure  
+Under Student Portal: "Login to CBIT Portal" — Attendance, marks, and leave requests. Link: https://erp.cbit.org.in/  
+Under Fees and Financial Assistance : "Tution Fee Structure" —  Details about the tuition fee and available financial aid at CBIT.. Link: https://cbit.ac.in/academic_post/fees-financial-assistance  
+
+
+
+
+##AIDS
+
+#Faculty_knowledgeAids.txt
+Dr. K. Radhika is a Professor & Head in the AIDS department. They teach Cloud Computing, Data Science, and Machine Learning. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Profile-KRadhika-17-2-2025-AI_DS.pdf
+Dr. Nitul Dutta is a Professor in the AIDS department. They teach Computer Networks, Operating systems. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/NITUL-aids-DEPARTMENT.pdf
+Dr. D. Lakshmi Srinivasa Reddy is a Associate Professor in the AIDS department. They teach Machine Learning, Deep Learning. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/ITD_Dr-DLSREDDY-Profile_Jan-2023.pdf
+Dr. Kadiyala Ramana is a Associate Professor in the AIDS department. They teach Computer Networks, Computer System Architecture. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/CBIT_K.Ramana-Profile-AI_DS.pdf
+Dr. Pulipati Srilatha is a Associate Professor in the AIDS department. They teach Business Intelligence, Machine Learning, Deep Learning. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Srilatha-Profile-AIDS.pdf
+Dr. Srinivasarao Madala is a Associate Professor in the AIDS department. They teach Computer Networks, Operating systems, Open source Software. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Dr-M-Srinivasarao_CBIT-Profile.pdf
+Dr. T. Satya Kiranmai is a Assistant Professor in the AIDS department. They teach Data Mining , Machine Learning . Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Satya-Kiranmai-Tadepalli-Faculty-Profile-28.08.2024.pdf
+Smt. V. Krishna Aravinda is a Assistant Professor in the AIDS department. They teach Full stack Development
+ ,  Data analysis And Visualisation
+. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/V..K.Aravinda-_profile-25.04.2025.pdf
+Dr. S. Shobarani is a Assistant Professor in the AIDS department. They teach Discrete Mathematical Structures,Software project management. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Shobarani-CBIT-Profile-AI_DS-09.07.2025.pdf
+Dr. Sheena Mohammed is a Assistant Professor in the AIDS department. They teach Data Communications,Cryptography and Network Security. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/AIDS_Sheena-Mohammed-2025.pdf
+Mrs. Swathi Tejah Yalla is a Assistant Professor in the AIDS department. They teach Data Warehousing and Data Mining, Cloud Computing. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Swathi-Tejah-Yalla-Profile-27.05.2025.pdf
+Ms. Kaneez Fatima is a Assistant Professor in the AIDS department. They teach Cyber Security,Artificial Intelligence. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Kaneez_Fatima_AIDS.pdf
+Ms. Anjum Nabi Sheikh is a Assistant Professor in the AIDS department. They teach Data Structures. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Anjum-Nabi-CBIT-Profile.pdf
+Mrs. Batta Saranya is a Assistant Professor in the AIDS department. They teach Database Management Systems, Devops, DataScience. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Mrs.-BATTA-SARANYA-Profile-AIDS-2024.pdf
+Mr. Naveen Raja S M is a Assistant Professor in the AIDS department. They teach Artificial Intelligence. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Naveen-Raja_AI_DS_FACULTY-DETAILS.pdf
+Ms. Talla Sai Sree is a Assistant Professor in the AIDS department. They teach  Compiler Design,Data Mining. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Ms.-Talla-Sai-Sree-AIDS-Profile.pdf
+Ms. V. Vasuki Rohini Devi is a Assistant Professor in the AIDS department. They teach Deep Learning , Machine Learning. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/AIDS-V.Vasuki-Rohinidevi-_CBIT_Profile.pdf
+Mr. Pavan Kumar Singhal is a Assistant Professor in the AIDS department. They teach Data Science, Deep Learning. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Mr.-PAVAN-KUMAR-SINGHAL-AIDS-2024.pdf
+Ms. Yenigalla Pallavi is a Assistant Professor in the AIDS department. They teach Information Retrieval, Machine Learning. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Pallavi-Yenigalla-AIDS-2024.pdf
+Mr. M. Krishna Kishore is a Assistant Professor in the AIDS department. They teach Computer Networks, Cryptography. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/CBIT-Profile-M-Krishna-Kishore.pdf
+
+
+#Subjects_knowledge.txt
+Linear Algebra & Calculus (code: 22MTC01) is taught in Semester I.
+Optics and Semiconductor Physics (code: 22PYC01) is taught in Semester I.
+Problem Solving and Programming (code: 22CSC01) is taught in Semester I.
+English (code: 22EGC01) is taught in Semester I.
+Optics and Semiconductor Physics Lab (code: 22PYC03) is taught in Semester I.
+English Lab (code: 22EGC02) is taught in Semester I.
+Problem Solving and Programming Lab (code: 22CSC02) is taught in Semester I.
+CAD and Drafting (code: 22MEC01) is taught in Semester I.
+Digital Fabrication Lab (code: 22MEC38) is taught in Semester I.
+Differential Equations & Numerical Methods (code: 22MTC04) is taught in Semester II.
+Chemistry (code: 22CYC01) is taught in Semester II.
+Basic Electrical Engineering (code: 22EEC01) is taught in Semester II.
+Object Oriented Programming (code: 22CSC03) is taught in Semester II.
+Chemistry Lab (code: 22CYC02) is taught in Semester II.
+Object Oriented Programming Lab (code: 22CSC04) is taught in Semester II.
+Community Engagement (code: 22MBC02) is taught in Semester II.
+Robotics & Drones Lab (code: 22MEC37) is taught in Semester II.
+Basic Electrical Engineering Lab (code: 22EEC02) is taught in Semester II.
+Mathematical and Statistical Foundations (code: 22MTC07) is taught in Semester III.
+Operating Systems (code: 22CSC15) is taught in Semester III.
+Database Management Systems (code: 22CSC11) is taught in Semester III.
+Java Programming (code: 22ITC02) is taught in Semester III.
+Digital Logic and Computer Architecture (code: 22ITC01) is taught in Semester III.
+Data Structures (code: 22CSC05) is taught in Semester III.
+DBMS Lab (code: 22CSC33) is taught in Semester III.
+Java Programming Lab (code: 22ITC03) is taught in Semester III.
+Data Structures Lab (code: 22CSC31) is taught in Semester III.
+Internship / MOOC (3-4 Weeks) (code: 22ADI01) is taught in Semester III.
+Stochastic Process and Queueing Theory (code: 22MTC16) is taught in Semester IV.
+Systems and Signal Processing (code: 22ECC39) is taught in Semester IV.
+Design and Analysis of Algorithms (code: 22CSC14) is taught in Semester IV.
+Fundamentals of Machine Learning (code: 22ADC01) is taught in Semester IV.
+Engineering Economics and Accountancy (code: 22MBC01) is taught in Semester IV.
+Environmental Science (code: 22CEM01) is taught in Semester IV.
+SPQT Lab (code: 22MTC17) is taught in Semester IV.
+DAOA Lab (code: 22CSC34) is taught in Semester IV.
+Machine Learning Lab (code: 22ADC02) is taught in Semester IV.
+Linux & Latex Lab (code: 22ADC04) is taught in Semester IV.
+Upskill Certification Course – I (code: 22ADU01) is taught in Semester IV.
+Artificial Intelligence (code: 22CAC15) is taught in Semester V.
+Introduction to Data Science (code: 22ADC09) is taught in Semester V.
+Software Engineering (code: 22CSC21) is taught in Semester V.
+Enterprise Application Development (code: 22ITC08) is taught in Semester V.
+Computer Networks (code: 22ITC10) is taught in Semester V.
+Artificial Intelligence Lab (code: 22CAC16) is taught in Semester V.
+Data Science Lab (code: 22ADC10) is taught in Semester V.
+Mini Project (code: 22ADC11) is taught in Semester V.
+Competitive Coding (code: 22ITC16) is taught in Semester V.
+Big Data Analytics (code: 22ADC12) is taught in Semester VI.
+Deep Learning (code: 22CAC04) is taught in Semester VI.
+Industrial Internet of Things Systems (code: 22CIC07) is taught in Semester VI.
+Cloud Computing (code: 22ITC29) is taught in Semester VI.
+Big Data Analytics Lab (code: 22ADC13) is taught in Semester VI.
+Deep Learning Lab (code: 22CAC05) is taught in Semester VI.
+IIoT Lab (code: 22CIC08) is taught in Semester VI.
+Employability Skills (code: 22EGC03) is taught in Semester VI.
+Upskill Certification Course – II (code: 22ADU02) is taught in Semester VI.
+Generative AI (code: 22ADC14) is taught in Semester VII.
+Universal Human Values II: Understanding Harmony (code: 22EEM01) is taught in Semester VII.
+Generative AI Lab (code: 22ADC15) is taught in Semester VII.
+Project Part I (code: 22ADC16) is taught in Semester VII.
+Industrial/Rural Internship (code: 22ADI02) is taught in Semester VII.
+Comprehensive Viva Voice (code: 22ADC18) is taught in Semester VII.
+Technical Seminar (code: 22ADC19) is taught in Semester VIII.
+Project Part II (code: 22ADC20) is taught in Semester VIII.
+
+#OthersAids_knowledge.txt
+Under Events: "CBIT Annual Tech Fest" — Annual tech fest with coding & robotics. Link: https://www.cbit.ac.in/academic_post/events-aids/
+Under Placement: "Placement Portal" — Portal to view job openings and register. Link: https://www.cbit.ac.in/wp-content/uploads/2023/03/AIDS-Placements-Highlights.pdf
+Under Curriculum: "AIDS Curriculum PDF" — Full AIDS course syllabus. Link: https://cbit.ac.in/current_students/ug-and-pg-syllabus-structure
+Under Calendar: "Academic Calendar 2025" — Semester-wise dates and holidays. Link: https://www.cbit.ac.in/academic-calendar
+Under Student Portal: "Login to CBIT Portal" — Portal for students to access academic and personal information.
+. Link: https://erp.cbit.org.in/
+Under Fees and Financial Assistance : "Tution Fee Structure" —  Details about the tuition fee and available financial aid at CBIT.. Link: https://cbit.ac.in/academic_post/fees-financial-assistance
+
+
+
+#CSE-IOT
+
+
+# faculty_knowledge.txt (CSE-IoT)
+
+Dr. M. Swamy Das is a Professor in the CSE-IoT department. They teach Image Processing, Machine Learning, AI. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.M.Swamy-Das_CSE_May2023.pdf
+Dr. S. China Ramu is a Professor & Head (CSE & CHNMS) in the CSE-IoT department. They teach Mobile Databases, Data Science and Data Analysi. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.S.China-Ramu_CSE_Feb2024.pdf
+Dr. Dugyala Raman is a Professor in the CSE-IoT department. They teach Web Security, Networking, Security Groups. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.RamanDuggiyala_CSE_Nov2022final.pdf
+Dr. Sangeeta Gupta is a Professor (Deputed to CET) in the CSE-IoT department. They teach Cloud Computing Technology with NoSQL, Bigdata Analytics, Blockchain. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.Sangeetha-Gupta_CSE_Dec2023.pdf
+Dr. R. Ravinder Reddy is a Professor in the CSE-IoT department. They teach Anomaly Detection, Network Security. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.-Ravinder-Reddy_CSE_Feb2023.pdf
+Dr. Bruhadeshwar Bezawada is a Professor (Adjunct) in the CSE-IoT department. They teach Information security, network security. Profile: https://cbit.ac.in/wp-content/uploads/2019/04/Dr.-Bruhadeshwar_CSE_Dec2021.pdf
+Dr. T. Sridevi is an Associate Professor in the CSE-IoT department. They teach Computer Vision, Machine Learning. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.-T.-Sridevi_CSE-_feb2023.pdf
+Dr. V. Padmavathi is an Associate Professor in the CSE-IoT department. They teach Cryptography, Information Security, Quantum Cryptography. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.-V.-Padmavathi_CSE-Feb2024.pdf
+Dr. E. Padmalatha is an Associate Professor in the CSE-IoT department. They teach Software Engineering, DBMS, OOSD, Mobile Computing and Programming Languages. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.-E.-Padmalatha_CSEDept_May2023.pdf
+Dr. Kolla Morarjee is an Associate Professor in the CSE-IoT department. They teach OS, Computer Organization, Data Warehousing, Semantic Web, Data Analytics. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.Kolla-Morarjee_CSE_Feb2024.pdf
+Dr. Ravi Uyyala is an Associate Professor in the CSE-IoT department. They teach Reversible Data Hiding, Image Processing. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.-Ravi-Uyyala_CSE_FEB2024.pdf
+Dr. G. Vanita is an Associate Professor in the CSE-IoT department. They teach Information Retrieval, Machine Learning, Data Science. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.G.Vanita_CSE_Feb2024.pdf
+Dr. G. Kiran Kumar is an Associate Professor in the CSE-IoT department. They teach Automata, Compiler Design, Data Structures, Java Programming. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.G.KiranKumar_CSE_Dec2024.pdf
+Dr. Uma Maheswari V is an Associate Professor in the CSE-IoT department. They teach DIP, Distributed Systems, DLD, Data Communications. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.Uma-Maheswari_CSE.pdf
+Smt. I. Srujana is an Assistant Professor in the CSE-IoT department. They teach HCI, Multimedia Technologies, VC++, Internet Programming. Profile: https://cbit.ac.in/wp-content/uploads/2019/04/I.Srujana_CSE_Nov2021.pdf
+Smt. Ch. Vijaya Lakshmi is an Assistant Professor in the CSE-IoT department. They teach Web Programming, Data Structures, Distributed Systems. Profile: https://cbit.ac.in/wp-content/uploads/2019/04/12.-Smt.Ch_.Vijayalakshmi-Profile_CSE_2021.pdf
+Smt. A. Sangeetha is an Assistant Professor in the CSE-IoT department. They teach Data Mining, Sensor Networks, DAA, Web Technologies. Profile: https://cbit.ac.in/wp-content/uploads/2019/04/A-Sangeetha_CSE_NOV2021.pdf
+Sri B. Ramadasu is an Assistant Professor in the CSE-IoT department. They teach C, C++, DC, DCCN, AI, OOSE, RTS. Profile: https://cbit.ac.in/wp-content/uploads/2019/04/Ramadasu-Faculty-CSE.pdf
+Smt. E. Kalpana is an Assistant Professor in the CSE-IoT department. They teach MAD, Embedded Systems, Cloud Computing, Architecture. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/E.Kalpana_CSE_March2024.pdf
+Dr. T. Suvarna Kumari is an Assistant Professor in the CSE-IoT department. They teach SE, OOSD, MAD, OS, DS, RTS, Architecture. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/19.T.Suvarna-Kumari_CSE_2025.pdf
+Dr. K. Spandana is an Assistant Professor in the CSE-IoT department. They teach DS & Big Data, CA, Microprocessors, HCI. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.K.Spandana_CSE_Oct2023.pdf
+Smt. Ch. Madhavi Sudha is an Assistant Professor in the CSE-IoT department. They teach OOP using C++, Compiler Design, OOSD, Cloud Computing. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/CH.Madhavi-Sudha_CSE_FEB2024.pdf
+Sri K. Kiran Prakash is an Assistant Professor in the CSE-IoT department. They teach OOSE, SQAT, Digital Logic, Software Reuse. Profile: https://cbit.ac.in/wp-content/uploads/2019/04/KiranPrakash-Faculty-CSE.pdf
+Dr. B. Ramana Reddy is an Assistant Professor in the CSE-IoT department. They teach Automata Theory, Cloud Computing, ISM, DS. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.B-Ramana-Reddy_CSE_Feb2024.pdf
+Smt. S. Durga Devi is an Assistant Professor in the CSE-IoT department. They teach Linux, Architecture, DCCN, Unix. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/S.-Durga-Devi_CSE_Sep2022.pdf
+Sri A. Mohan is an Assistant Professor in the CSE-IoT department. They teach OOSD, CNS, DCCN, C/C++. Profile: https://cbit.ac.in/wp-content/uploads/2019/04/A.-Mohan_CSE_Dec2021.pdf
+Smt. E. Swathi is an Assistant Professor in the CSE-IoT department. They teach DCCN, LST, ML using Python, Java. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/E.-Swathi_CSE_FEB2024.pdf
+Smt. Isha Padhy is an Assistant Professor in the CSE-IoT department. They teach IP & Deep Learning, DS, Automata. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Isha-Padhy_CSE_Jun_2025.pdf
+Smt. G. Shanmukhi Rama is an Assistant Professor in the CSE-IoT department. They teach DS, Mobile Computing, Digital Electronics, SE. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/G.-Shanmukhi-Rama_CSE_April2023.pdf
+Dr. M. Venkata Krishna Reddy is an Assistant Professor in the CSE-IoT department. They teach ASN, E-Commerce, Cyber Security, FOSS. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.-M.-Venkata-Krishna-Reddy_CSE_june2025.pdf
+Dr. Anila Macharla is an Assistant Professor in the CSE-IoT department. They teach Data Preparation, Open Source Technologies. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Dr.M.Anila_CSE_Mayl2024.pdf
+Sri J. Shiva Sai is an Assistant Professor in the CSE-IoT department. They teach Web Technologies, IP, Computer Graphics, HCI. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/J-Shiva-Sai_CSE_Feb2024.pdf
+Ms. B. Deepthi is an Assistant Professor in the CSE-IoT department. They teach CN, Compiler Design, OS, IoT, DPA. Profile: https://www.cbit.ac.in/wp-content/uploads/2023/03/Deepthi_CSE_2024.pdf
+Mr. Venkata Siva Rao Alapati is an Assistant Professor in the CSE-IoT department. They teach SE, CO, OS, ACA. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/VenkataSivaRaoAlapati_CSE_SEP2022.pdf
+Mr. Kadari Kishorekumar is an Assistant Professor in the CSE-IoT department. They teach Neural Networks, Python, CN. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/K-Kishore-Kumar_CSE_April2025.docx.pdf
+Smt. B. Deepika is an Assistant Professor in the CSE-IoT department. They teach FLAT, DAA, CN, OOAD, IoT Security. Profile: https://www.cbit.ac.in/wp-content/uploads/2019/04/Deepika-B_CSE_June2025.pdf
+
+
+
+
+
+# subject_knowledge.txt (CSE-IoT)
+Linear Algebra & Calculus (code: 22MTC01) is taught in Semester 1.
+Optics and Semiconductor Physics (code: 22PYC01) is taught in Semester 1.
+Problem Solving and Programming using C (code: 22CSC01N) is taught in Semester 1.
+English (code: 22EGC01N) is taught in Semester 1.
+Optics and Semiconductor Physics Lab (code: 22PYC03) is taught in Semester 1.
+English Lab (code: 22EGC02N) is taught in Semester 1.
+Problem Solving and Programming using C Lab (code: 22CSC02N) is taught in Semester 1.
+Engineering Graphics (code: 22MEC01N) is taught in Semester 1.
+Digital Fabrication Workshop (code: 22MEC38N) is taught in Semester 1.
+Differential Equations and Numerical Methods (code: 22MTC04) is taught in Semester 2.
+Chemistry (code: 22CYC01) is taught in Semester 2.
+Basic Electrical Engineering (code: 22EEC01) is taught in Semester 2.
+Data Structures using C++ (code: 22ITC20N) is taught in Semester 2.
+Chemistry Lab (code: 22CYC02) is taught in Semester 2.
+Community Engagement (code: 22MBC02N) is taught in Semester 2.
+Data Structures using C++ Lab (code: 22ITC21N) is taught in Semester 2.
+Robotics and Drones Lab (code: 22MEC37N) is taught in Semester 2.
+Basic Electrical Engineering Lab (code: 22EEC02) is taught in Semester 2.
+Database Management Systems (code: 22CSC11N) is taught in Semester 3.
+Java Programming (code: 22ITC02N) is taught in Semester 3.
+Design and Analysis of Algorithms (code: 22CSC14N) is taught in Semester 3.
+Discrete Mathematics (code: 22ITC05N) is taught in Semester 3.
+Digital Logic and Computer Architecture (code: 22ITC01N) is taught in Semester 3.
+Fundamentals of Cyber Security and Tools (code: 22CIC01) is taught in Semester 3.
+Database Management Systems Lab (code: 22CSC13N) is taught in Semester 3.
+Java Programming Lab (code: 22ITC03N) is taught in Semester 3.
+Design and Analysis of Algorithms Lab (code: 22CSC58) is taught in Semester 3.
+MOOCs / Training / Internship (code: 22CII01) is undertaken in Semester 3.
+Mathematical Foundation for Data Science and Security (code: 22MTC13) is taught in Semester 4.
+Principles of Artificial Intelligence (code: 22CAC03N) is taught in Semester 4.
+Theory of Computation (code: 22CSC48) is taught in Semester 4.
+Web Programming (code: 22CSC42) is taught in Semester 4.
+Basic Electronics and Sensors (code: 22ECC36) is taught in Semester 4.
+Engineering Economics and Accountancy (code: 22MBC01) is taught in Semester 4.
+Principles of Artificial Intelligence Lab (code: 22CAC06N) is taught in Semester 4.
+Web Programming Lab (code: 22CSC43) is taught in Semester 4.
+Basic Electronics and Sensors Lab (code: 22ECC37) is taught in Semester 4.
+Upskill Certification Course – I (code: 22CICU01) is taken in Semester 4.
+Blockchain Technology (code: 22CIC05) is taught in Semester 5.
+Operating Systems (code: 22CSC15N) is taught in Semester 5.
+Industrial Internet of Things (code: 22CIC07N) is taught in Semester 5.
+Computer Networks (code: 22ITC10) is taught in Semester 5.
+Indian Constitution and Fundamental Principles (code: 22EGM01) is a non-credit subject in Semester 5.
+Professional Elective – I is taken in Semester 5.
+Operating Systems Lab (code: 22CSC18N) is conducted in Semester 5.
+Industrial Internet of Things Lab (code: 22CIC08N) is conducted in Semester 5.
+Computer Networking Technologies Lab (code: 22ITC16N) is conducted in Semester 5.
+Employability Skills (code: 22EGC03) is taught in Semester 5.
+Professional Elective – I Lab is conducted in Semester 5.
+Industrial/ Rural Internship (code: 22CICI02) is undertaken in Semester 5.
+Ethical Hacking (code: 22CIC21) is taught in Semester 6.
+Cryptography and Network Security (code: 22CIC09) is taught in Semester 6.
+Design and Development of Blockchain Applications (code: 22CIC13N) is taught in Semester 6.
+Professional Elective – II is taken in Semester 6.
+Open Elective – I is taken in Semester 6.
+Software Engineering (code: 22CSC21N) is taught in Semester 6.
+Ethical Hacking Lab (code: 22CIC22) is conducted in Semester 6.
+Design and Development of Blockchain Applications Lab (code: 22CIC14N) is conducted in Semester 6.
+Professional Elective – II Lab is conducted in Semester 6.
+Mini Project (code: 22CIC60) is taken in Semester 6.
+Upskill Certification Course – II (code: 22CICU02) is taken in Semester 6.
+Cybersecurity: Attacks & Defenses (code: 22CIC23) is taught in Semester 7.
+Professional Elective – III is taken in Semester 7.
+Professional Elective – IV is taken in Semester 7.
+Professional Elective – V is taken in Semester 7.
+Open Elective – II is taken in Semester 7.
+Universal Human Values-II: Understanding Harmony (code: 22EEM01) is taught in Semester 7.
+Cybersecurity: Attacks & Defenses Lab (code: 22CIC24) is conducted in Semester 7.
+Professional Elective – III Lab is conducted in Semester 7.
+Technical Seminar (code: 22CIC17) is taken in Semester 7.
+Project Part - I (code: 22CIC18) is taken in Semester 7.
+Open Elective – III is taken in Semester 8.
+Environmental Science (code: 22CEM01) is a non-credit subject in Semester 8.
+Project Part – II (code: 22CIC20) is undertaken in Semester 8.
+
+
+# others_knowledge.txt (CSE-IoT)
+Under Events: "CBIT Annual Tech Fest" — Annual tech fest with coding & robotics. Link: 
+https://www.cbit.ac.in/campuslife_post/clubs-activities-report/
+Under Placements: "Placement Portal" — Portal to view job openings and register. Link: https://placements.cbit.ac.in/
+Under Curriculum: "IOT Curriculum PDF" — Full CSE-IoT course syllabus. Link: https://www.cbit.ac.in/wp-content/uploads/2021/09/CET-749_R-22A_Syllabus_23.07.2025-Updated.pdf
+Under Transport: "CBIT Transport Facilities" — Details of Bus Routes, fees etc. Link: https://www.cbit.ac.in/current_students/transport/
+Under Registration: "Exam Registration Form" — Register for mid or final exams. Link: https://student.cbit.ac.in/exams/register
+Under Fees and Financial Assistance: "Tution Fee Structure" — Details of fee structure. Link: https://www.cbit.ac.in//wp-content/uploads/2019/01/Tution-Fee.pdf
+Under FAQs: "Student Handbook" — General policies, rules, contacts. Link: https://cbit.ac.in/student-handbook.pdf
+Under Student Portal: "Login to CBIT Portal" — Attendance, marks, and leave requests. Link: https://erp.cbit.org.in/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
